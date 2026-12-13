@@ -19,6 +19,7 @@ jobs:
       - run: npm install
       - run: npx cap add android
       - run: npx @capacitor/assets generate --android --iconBackgroundColor '#050d18' --iconBackgroundColorDark '#050d18'
+      - run: rm -rf android/app/src/main/res/mipmap-anydpi-v26
       - run: npx cap sync android
       - run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4

@@ -1,0 +1,7 @@
+{
+  "appId": "com.skydome.game",
+  "appName": "Sky Dome",
+  "webDir": "www",
+  "android": { "allowMixedContent": true },
+  "backgroundColor": "#050d18"
+}
